@@ -1,5 +1,9 @@
 [build-system]
-requires = ["setuptools", "cython", "numpy"]
+requires = [
+    "setuptools>=77.0.3",
+    "cython>=3.1.5",
+    "numpy>=2.0"
+]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -9,15 +13,14 @@ authors = [
 ]
 
 classifiers = [
-    "License :: OSI Approved :: MIT License",
     "Development Status :: 5 - Production/Stable",
     "Natural Language :: English",
     "Programming Language :: Python",
-    "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
     "Programming Language :: Python :: Implementation :: CPython",
     "Operating System :: POSIX :: Linux",
     "Operating System :: MacOS",
@@ -29,11 +32,12 @@ classifiers = [
 dependencies = ["numpy>=2.0"]
 description = "JPEG-LS for Python via CharLS C++ Library"
 keywords = ["python, jpeg"]
-license = {text = "MIT"}
+license = "MIT"
+license-files = ["license.txt"]
 name = "pyjpegls"
 readme = "readme.md"
-requires-python = ">=3.9"
-version = "1.5.1"
+requires-python = ">=3.10"
+version = "1.6.0"
 
 [project.urls]
 documentation = "https://pydicom.github.io/pydicom"
